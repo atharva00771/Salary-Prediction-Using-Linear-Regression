@@ -1,56 +1,86 @@
-# Salary Prediction Using Linear Regression
+# 💰 Salary Prediction Using Linear Regression
 
-## Project Overview
+![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-black?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical-blue?style=for-the-badge&logo=numpy)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?style=for-the-badge&logo=jupyter)
 
-This project predicts employee salaries using the Linear Regression algorithm. It demonstrates the complete machine learning workflow, including data preprocessing, model training, prediction, and performance evaluation.
+---
 
-## Objective
+## 📌 Project Overview
 
-To build a regression model that predicts employee salary based on the available features and evaluate its performance using standard regression metrics.
+This project predicts employee salaries using the **Linear Regression** algorithm. It demonstrates a complete Machine Learning workflow including data preprocessing, model training, prediction, and evaluation.
 
-## Technologies Used
+---
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Jupyter Notebook
+## 🎯 Objective
 
-## Machine Learning Workflow
+Build a Machine Learning model that predicts salary based on employee features and evaluates its performance using regression metrics.
 
-1. Import Libraries
-2. Load Dataset
-3. Data Exploration
-4. Handle Missing Values
-5. Feature Engineering
-6. Train-Test Split
-7. Linear Regression Model
-8. Model Prediction
-9. Model Evaluation
+---
 
-## Evaluation Metrics
+## 🛠️ Technologies Used
 
-- Mean Absolute Error (MAE)
-- Mean Squared Error (MSE)
-- Root Mean Squared Error (RMSE)
-- R² Score
+- 🐍 Python
+- 🐼 Pandas
+- 🔢 NumPy
+- 🤖 Scikit-learn
+- 📊 Matplotlib
+- 📓 Jupyter Notebook
 
-## Model Performance
+---
 
-**R² Score:** 0.9635
+## ⚙️ Machine Learning Workflow
 
-The model achieved approximately **96.35% accuracy** in explaining the variance of the target variable.
+- 📥 Import Libraries
+- 📂 Load Dataset
+- 🔍 Data Exploration
+- 🧹 Data Preprocessing
+- 🔄 Train-Test Split
+- 🤖 Train Linear Regression Model
+- 📈 Predict Salary
+- 📊 Evaluate Model Performance
 
-## Project Structure
+---
 
-```
+## 📊 Model Evaluation
+
+| Metric | Value |
+|---------|-------|
+| 📈 R² Score | **0.9635** |
+| 📉 MAE | Calculated |
+| 📉 MSE | Calculated |
+| 📉 RMSE | Calculated |
+
+---
+
+## 📁 Project Structure
+
+```text
 Salary-Prediction-Using-Linear-Regression/
 │── Salary_Prediction.ipynb
 │── salary.csv
 │── README.md
 ```
 
-## Author
+---
 
-Atharva Avhad
+## 🚀 Future Improvements
+
+- Feature Engineering
+- Hyperparameter Tuning
+- Random Forest Regression
+- XGBoost Regression
+
+---
+
+## 👨‍💻 Author
+
+**Atharva Avhad**
+
+🎓 B.Tech - Artificial Intelligence & Data Science
+
+---
+
+### ⭐ If you like this project, don't forget to Star the repository!
